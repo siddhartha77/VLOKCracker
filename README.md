@@ -36,4 +36,4 @@ With all those valid licence files, you can then send each one and run the targe
 
 # Building
 Since the cracker uses the Intel AES and SHA instructions, you must build with those extensions.
-`gcc -g cracker.c -o cracker -maes -msse4.1 -msha -O4`
+`gcc cracker.c utils/*.c -o cracker -maes -msse4.1 -msha -O4`
